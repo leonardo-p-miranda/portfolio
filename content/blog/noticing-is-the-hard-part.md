@@ -11,7 +11,7 @@ I wish I were better at writing, or at video. Ira Glass calls this [the gap](htt
 
 In software, AI is closing that gap from the skill side. Starting a SaaS has never been easier. One person can ship in a weekend what used to take a team a quarter, and Sam Altman [expects a one-person billion-dollar company](https://fortune.com/2024/02/04/sam-altman-one-person-unicorn-silicon-valley-founder-myth/) soon. When anyone can build, building stops being the advantage.
 
-Good software used to come from specialized teams. Someone owned the empty states. Someone else spent a week on how a menu opens. Those roles are disappearing, and one person now covers all of them. That isn't only a loss. In *The Mythical Man-Month*, Fred Brooks argued that [conceptual integrity](https://martinfowler.com/bliki/MythicalManMonth.html), a system that feels designed by one mind, matters more than anything else in design. A single builder can get there, but only by paying the attention a whole team used to pay.
+Good software used to come from teams of specialists. A researcher sat with users. A designer drew the flows. A UX writer chose the words on every button. A front-end engineer fought for the spacing, and QA clicked through the edge cases nobody else would. Now, with AI, one person can cover all of it. That isn't only a loss. In *The Mythical Man-Month*, Fred Brooks argued that [conceptual integrity](https://martinfowler.com/bliki/MythicalManMonth.html), a system that feels designed by one mind, matters more than anything else in design. A single builder can get there, but only by paying the attention a whole team used to pay.
 
 I think that takes obsession, of two kinds.
 

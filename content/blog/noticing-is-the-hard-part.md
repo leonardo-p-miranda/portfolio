@@ -33,8 +33,8 @@ Dieter Rams wrote that [good design is thorough down to the last detail](https:/
 
 What changed is that the fix now takes a minute. AI made the doing almost free. It didn't make noticing any cheaper, and noticing comes from caring about the problem and the work long after it's "good enough".
 
-![The Mevi dashboard in May 2026, above, and in December 2026, below](/assets/img/blog/noticing-is-the-hard-part/dashboard-may-vs-december.png)
+![The Mevi patient record in June 2026, above, and in December 2026, below](/assets/img/blog/noticing-is-the-hard-part/patient-june-vs-december.png)
 
-*The same Mevi dashboard, May (top) and December 2026. Almost none of the difference came from one big redesign. Most of it was small things, noticed one at a time.*
+*The same patient record in Mevi, June (top) and December 2026. Almost none of the difference came from one big redesign. Most of it was small things, noticed one at a time.*
 
 A lot of software works now. Only some of it is good, and the difference is people who notice small things and fix them.

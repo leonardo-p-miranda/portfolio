@@ -3,7 +3,7 @@ title: Noticing Is the Hard Part
 slug: noticing-is-the-hard-part
 date: 2026-12-15T12:00:00
 summary: AI made building software fast. It didn't make anyone care. On obsession with the problem, obsession with the solution, and the small things nobody asks for.
-readingTime: 3 min
+readingTime: 4 min
 cover: /assets/img/blog/noticing-is-the-hard-part.svg
 ---
 
@@ -24,6 +24,8 @@ At [Mevi](https://mevi.pro), the problem is the front desk of a small clinic. Sp
 ![MeviZap: the clinic's WhatsApp inbox inside Mevi, each conversation next to the patient's next appointment](/assets/img/blog/noticing-is-the-hard-part/mevizap.png)
 
 *MeviZap. The clinic's WhatsApp, inside the agenda, next to the patient's next appointment.*
+
+Most of what's good in Mevi came this way: from real people with real needs, and a lot of back and forth with them. A request is rarely the answer as asked. Each one is a small design problem. What does this person actually need, and where does it fit so that everything else still makes sense? Answer that well, again and again, in [short feedback loops](/blog/why-xp-still-matters), and the product starts to lean toward how clinics really work, not how I imagined they did. Nothing I could plan alone beats that.
 
 ## With the solution
 

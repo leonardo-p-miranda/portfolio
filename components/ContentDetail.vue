@@ -85,5 +85,8 @@ onMounted(() => titleReveal(titleEl))
 :deep(.prose hr) { border: none; border-top: 1px solid var(--color-border); margin: 3rem 0; }
 :deep(.prose a) { color: var(--color-accent); text-decoration: none; border-bottom: 1px solid transparent; transition: border-color 0.2s; }
 :deep(.prose a:hover) { border-bottom-color: var(--color-accent); }
+:deep(.prose img) { display: block; width: 100%; height: auto; border: 1px solid var(--color-border); }
+:deep(.prose p:has(> img)) { margin: 2.5rem 0 0.75rem; }
+:deep(.prose p:has(> img) + p) { font-size: 0.875rem; line-height: 1.6; color: var(--color-tertiary); margin-bottom: 2.5rem; }
 :deep(.prose code) { font-family: var(--font-mono); font-size: 0.875em; background: #f5f5f5; padding: 0.15em 0.4em; }
 </style>

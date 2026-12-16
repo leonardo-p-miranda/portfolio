@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" fill="none" role="img" aria-label="A row of buttons where one sits a few pixels lower than the rest, circled by a magnifying glass">
+  <rect width="1200" height="460" fill="#ffffff"/>
+
+  <!-- faint 3px watermark -->
+  <text x="600" y="430" font-family="'Syne', system-ui, sans-serif" font-size="380" font-weight="800" fill="#f4f4f4" text-anchor="middle" letter-spacing="-10">3px</text>
+
+  <!-- baseline guide -->
+  <line x1="150" y1="250" x2="1050" y2="250" stroke="#0001dc" stroke-width="1.5" stroke-dasharray="6 8" opacity="0.5"/>
+
+  <!-- buttons, all aligned except the fourth -->
+  <g stroke="#0a0a0a" stroke-width="3.5" fill="#ffffff">
+    <rect x="170" y="200" width="140" height="50" rx="25"/>
+    <rect x="340" y="200" width="140" height="50" rx="25"/>
+    <rect x="510" y="200" width="140" height="50" rx="25"/>
+    <rect x="680" y="208" width="140" height="50" rx="25"/>
+    <rect x="850" y="200" width="140" height="50" rx="25"/>
+  </g>
+  <g stroke="#0a0a0a" stroke-width="3.5" stroke-linecap="round">
+    <line x1="205" y1="225" x2="275" y2="225"/>
+    <line x1="375" y1="225" x2="445" y2="225"/>
+    <line x1="545" y1="225" x2="615" y2="225"/>
+    <line x1="715" y1="233" x2="785" y2="233"/>
+    <line x1="885" y1="225" x2="955" y2="225"/>
+  </g>
+
+  <!-- loupe on the misaligned one -->
+  <circle cx="750" cy="232" r="108" stroke="#0001dc" stroke-width="5"/>
+  <line x1="826" y1="308" x2="900" y2="382" stroke="#0001dc" stroke-width="12" stroke-linecap="round"/>
+
+  <!-- offset annotation -->
+  <g stroke="#0001dc" stroke-width="2.5" stroke-linecap="round">
+    <line x1="832" y1="250" x2="832" y2="258"/>
+    <line x1="826" y1="250" x2="838" y2="250"/>
+    <line x1="826" y1="258" x2="838" y2="258"/>
+  </g>
+  <text x="750" y="300" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="22" fill="#0001dc" text-anchor="middle">3px</text>
+</svg>
